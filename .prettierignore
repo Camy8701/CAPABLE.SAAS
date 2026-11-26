@@ -1,0 +1,5 @@
+public/assets/
+verification/
+node_modules/
+dist/
+reference.html
